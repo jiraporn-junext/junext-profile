@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background -->
+  <rect width="64" height="64" rx="14" fill="#f0fdf4"/>
+
+  <!-- J stem -->
+  <path d="M30 12 L30 42 Q30 52 20 52 Q14 52 11 47" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- J top bar -->
+  <line x1="30" y1="12" x2="38" y2="12" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Leaf on top of J -->
+  <ellipse cx="30" cy="8" rx="4" ry="6" fill="#4d7c0f" transform="rotate(-20 30 8)"/>
+  <ellipse cx="30" cy="8" rx="3" ry="5" fill="#65a30d" transform="rotate(-20 30 8)"/>
+  <!-- Leaf vein -->
+  <path d="M28 11 Q30 7 32 5" stroke="#4d7c0f" stroke-width="0.8" stroke-linecap="round" fill="none"/>
+
+  <!-- X / chevrons (>> style) -->
+  <path d="M42 22 L50 32 L42 42" stroke="#8a7340" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M47 22 L55 32 L47 42" stroke="#8a7340" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+  <rect width="64" height="64" fill="#8ecdc4"/>
+  <!-- long dark hair behind -->
+  <rect x="18" y="8"  width="28" height="4"  fill="#1a1008"/>
+  <rect x="16" y="10" width="32" height="4"  fill="#1a1008"/>
+  <rect x="14" y="12" width="36" height="6"  fill="#1a1008"/>
+  <rect x="12" y="16" width="6"  height="28" fill="#1a1008"/>
+  <rect x="14" y="40" width="4"  height="10" fill="#1a1008"/>
+  <rect x="46" y="16" width="6"  height="28" fill="#1a1008"/>
+  <rect x="46" y="40" width="4"  height="10" fill="#1a1008"/>
+  <rect x="26" y="10" width="6"  height="4"  fill="#2d1f0a"/>
+  <!-- face -->
+  <rect x="18" y="16" width="28" height="26" fill="#f0b882"/>
+  <rect x="18" y="30" width="4"  height="4"  fill="#e8a070" opacity="0.5"/>
+  <rect x="42" y="30" width="4"  height="4"  fill="#e8a070" opacity="0.5"/>
+  <!-- eyebrows -->
+  <rect x="20" y="22" width="8"  height="2"  fill="#2d1a0e"/>
+  <rect x="36" y="22" width="8"  height="2"  fill="#2d1a0e"/>
+  <!-- eye whites -->
+  <rect x="20" y="26" width="8"  height="4"  fill="white"/>
+  <rect x="36" y="26" width="8"  height="4"  fill="white"/>
+  <!-- pupils -->
+  <rect x="23" y="27" width="3"  height="3"  fill="#1a0a04"/>
+  <rect x="39" y="27" width="3"  height="3"  fill="#1a0a04"/>
+  <rect x="25" y="27" width="1"  height="1"  fill="white"/>
+  <rect x="41" y="27" width="1"  height="1"  fill="white"/>
+  <!-- glasses -->
+  <rect x="19" y="25" width="10" height="6"  stroke="#374151" stroke-width="1.5" fill="none"/>
+  <rect x="35" y="25" width="10" height="6"  stroke="#374151" stroke-width="1.5" fill="none"/>
+  <rect x="29" y="27" width="6"  height="2"  fill="#374151"/>
+  <rect x="12" y="26" width="7"  height="2"  fill="#374151"/>
+  <rect x="45" y="26" width="7"  height="2"  fill="#374151"/>
+  <rect x="19" y="25" width="10" height="6"  fill="#bfdbfe" opacity="0.12"/>
+  <rect x="35" y="25" width="10" height="6"  fill="#bfdbfe" opacity="0.12"/>
+  <!-- nose -->
+  <rect x="30" y="34" width="4"  height="2"  fill="#d4956a"/>
+  <!-- smile -->
+  <rect x="26" y="38" width="2"  height="2"  fill="#c07040"/>
+  <rect x="28" y="40" width="8"  height="2"  fill="#c07040"/>
+  <rect x="36" y="38" width="2"  height="2"  fill="#c07040"/>
+  <!-- neck -->
+  <rect x="27" y="42" width="10" height="6"  fill="#e8a87c"/>
+  <!-- clothing — white shirt -->
+  <rect x="14" y="48" width="36" height="16" fill="#f1f5f9"/>
+  <rect x="18" y="46" width="28" height="4"  fill="#e2e8f0"/>
+  <rect x="26" y="46" width="12" height="6"  fill="#cbd5e1"/>
+  <!-- shirt shadow/collar detail -->
+  <rect x="29" y="46" width="6"  height="4"  fill="#94a3b8"/>
+</svg>

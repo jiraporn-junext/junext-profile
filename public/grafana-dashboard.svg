@@ -1,0 +1,92 @@
+<svg width="560" height="340" viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif">
+  <!-- Background -->
+  <rect width="560" height="340" fill="#111217"/>
+
+  <!-- Top toolbar -->
+  <rect width="560" height="36" fill="#181b1f"/>
+  <rect x="0" y="36" width="560" height="1" fill="#2c3235"/>
+  <!-- Grafana logo area -->
+  <circle cx="18" cy="18" r="8" fill="#F46800" opacity="0.9"/>
+  <text x="30" y="23" fill="#d8d9da" font-size="12" font-weight="600">Junext · API Overview</text>
+  <!-- Time range -->
+  <rect x="440" y="8" width="108" height="20" rx="3" fill="#292c2f"/>
+  <text x="448" y="22" fill="#9fa7b3" font-size="10">Last 1 hour  ▾</text>
+
+  <!-- Row label -->
+  <rect x="0" y="37" width="560" height="20" fill="#1a1d21"/>
+  <text x="10" y="51" fill="#6c7a89" font-size="10" font-weight="600" letter-spacing="0.5">OVERVIEW</text>
+
+  <!-- Stat panel 1: Request Rate -->
+  <rect x="8" y="62" width="120" height="70" rx="4" fill="#1f2329"/>
+  <text x="16" y="78" fill="#9fa7b3" font-size="9">Request Rate</text>
+  <text x="16" y="104" fill="#73bf69" font-size="22" font-weight="700">2.4k</text>
+  <text x="16" y="120" fill="#9fa7b3" font-size="9">req/s  ▲ 12%</text>
+
+  <!-- Stat panel 2: Error Rate -->
+  <rect x="136" y="62" width="120" height="70" rx="4" fill="#1f2329"/>
+  <text x="144" y="78" fill="#9fa7b3" font-size="9">Error Rate</text>
+  <text x="144" y="104" fill="#f2495c" font-size="22" font-weight="700">0.3%</text>
+  <text x="144" y="120" fill="#9fa7b3" font-size="9">errors  ▼ 4%</text>
+
+  <!-- Stat panel 3: P95 Latency -->
+  <rect x="264" y="62" width="120" height="70" rx="4" fill="#1f2329"/>
+  <text x="272" y="78" fill="#9fa7b3" font-size="9">P95 Latency</text>
+  <text x="272" y="104" fill="#fade2a" font-size="22" font-weight="700">142ms</text>
+  <text x="272" y="120" fill="#9fa7b3" font-size="9">p95  ▲ 3%</text>
+
+  <!-- Stat panel 4: Uptime -->
+  <rect x="392" y="62" width="160" height="70" rx="4" fill="#1f2329"/>
+  <text x="400" y="78" fill="#9fa7b3" font-size="9">Uptime</text>
+  <text x="400" y="104" fill="#73bf69" font-size="22" font-weight="700">99.98%</text>
+  <text x="400" y="120" fill="#9fa7b3" font-size="9">last 30 days</text>
+
+  <!-- Time series panel -->
+  <rect x="8" y="140" width="544" height="130" rx="4" fill="#1f2329"/>
+  <text x="16" y="157" fill="#d8d9da" font-size="10" font-weight="600">HTTP Request Duration (p50, p95, p99)</text>
+
+  <!-- Chart area -->
+  <!-- Grid lines -->
+  <line x1="16" y1="250" x2="544" y2="250" stroke="#2c3235" stroke-width="1"/>
+  <line x1="16" y1="225" x2="544" y2="225" stroke="#2c3235" stroke-width="1"/>
+  <line x1="16" y1="200" x2="544" y2="200" stroke="#2c3235" stroke-width="1"/>
+  <line x1="16" y1="175" x2="544" y2="175" stroke="#2c3235" stroke-width="1"/>
+  <!-- Y axis labels -->
+  <text x="8" y="253" fill="#6c7a89" font-size="8" text-anchor="middle">0</text>
+  <text x="12" y="228" fill="#6c7a89" font-size="8" text-anchor="middle">50</text>
+  <text x="14" y="203" fill="#6c7a89" font-size="8" text-anchor="middle">100</text>
+  <text x="14" y="178" fill="#6c7a89" font-size="8" text-anchor="middle">150</text>
+
+  <!-- p50 line (green) -->
+  <polyline points="30,238 80,235 130,232 180,236 230,230 280,228 330,233 380,229 430,226 480,231 530,228" fill="none" stroke="#73bf69" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- p50 fill -->
+  <polygon points="30,238 80,235 130,232 180,236 230,230 280,228 330,233 380,229 430,226 480,231 530,228 530,252 30,252" fill="#73bf69" opacity="0.08"/>
+
+  <!-- p95 line (yellow) -->
+  <polyline points="30,218 80,212 130,208 180,215 230,205 280,200 330,210 380,204 430,198 480,207 530,202" fill="none" stroke="#fade2a" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- p99 line (red) -->
+  <polyline points="30,200 80,190 130,185 180,195 230,180 280,172 330,188 380,178 430,168 480,182 530,175" fill="none" stroke="#f2495c" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- X axis labels -->
+  <text x="30" y="263" fill="#6c7a89" font-size="8" text-anchor="middle">10:00</text>
+  <text x="130" y="263" fill="#6c7a89" font-size="8" text-anchor="middle">10:20</text>
+  <text x="230" y="263" fill="#6c7a89" font-size="8" text-anchor="middle">10:40</text>
+  <text x="330" y="263" fill="#6c7a89" font-size="8" text-anchor="middle">11:00</text>
+  <text x="430" y="263" fill="#6c7a89" font-size="8" text-anchor="middle">11:20</text>
+  <text x="530" y="263" fill="#6c7a89" font-size="8" text-anchor="middle">11:40</text>
+
+  <!-- Legend -->
+  <rect x="340" y="148" width="8" height="2" fill="#73bf69" rx="1"/>
+  <text x="352" y="158" fill="#9fa7b3" font-size="8">p50</text>
+  <rect x="375" y="148" width="8" height="2" fill="#fade2a" rx="1"/>
+  <text x="387" y="158" fill="#9fa7b3" font-size="8">p95</text>
+  <rect x="410" y="148" width="8" height="2" fill="#f2495c" rx="1"/>
+  <text x="422" y="158" fill="#9fa7b3" font-size="8">p99</text>
+
+  <!-- Alert panel bottom -->
+  <rect x="8" y="278" width="544" height="54" rx="4" fill="#1f2329"/>
+  <rect x="8" y="278" width="4" height="54" rx="2" fill="#fade2a"/>
+  <text x="20" y="296" fill="#d8d9da" font-size="10" font-weight="600">⚠  Firing Alerts</text>
+  <text x="20" y="312" fill="#9fa7b3" font-size="9">HighLatency: p95 latency &gt; 200ms on service=auth  ·  Triggered 2 min ago</text>
+  <text x="20" y="326" fill="#6c7a89" font-size="9">API error rate elevated on pod junext-api-7f9d  ·  Triggered 8 min ago</text>
+</svg>

@@ -1,0 +1,98 @@
+export const translations = {
+  en: {
+    nav: {
+      connect: 'Connect ✉',
+      cv: 'CV ↓',
+      github: 'GitHub',
+    },
+    company: {
+      welcome: 'Welcome to Junext AB',
+      headline: "What's",
+      next: 'Next?',
+      bio: "Hi, I'm Jiraporn! I run Junext AB — a consultancy specialising in Backend & Cloud Infrastructure Engineering (AWS, GCP) with expertise in Business Intelligence. I'm also expanding into CyberSecurity, Digital Forensics, and AI — areas I'm actively building expertise in and eager to take on.",
+    },
+    card: {
+      title: 'Backend & Cloud Infrastructure Engineer with expertise in Business Intelligence',
+      subtitle: 'Practicing on CyberSecurity · Digital Forensics · AI',
+      bio: "I'm a pragmatic and curious person who genuinely loves solving problems. When I'm not coding, you'll find me outdoors enjoying nature, playing tennis, or tending to my garden. 🌿🎾",
+      skills: 'Skills',
+      certifications: 'Certifications',
+      courses: 'Courses',
+      education: 'Education',
+      interests: 'Interests',
+    },
+    experience: {
+      title: 'Experience & Clients 🤝',
+      subtitle: '15+ years in the industry',
+      now: 'Now',
+      client: 'Client',
+    },
+    customers: {
+      title: 'Happy Customers 🤝',
+      subtitle: 'Proud to work alongside great organisations',
+      visit: 'Visit ↗',
+      tf_desc: 'Region Stockholm — public transport authority',
+      gokind_desc: "Just follow the money — automatically find opportunities and risks in any bank account via Gokind's API",
+    },
+    footer: {
+      details: 'Company Details',
+      address: 'Address',
+      phone: 'Phone',
+      rights: 'All rights reserved',
+      registered: 'Registered ✓',
+    },
+    phone: {
+      hidden: 'Hidden — answer a Java question to reveal',
+      challenge: 'Java challenge 🎯',
+      wrong: 'Wrong — trying another question…',
+    },
+  },
+  sv: {
+    nav: {
+      connect: 'Kontakt ✉',
+      cv: 'CV ↓',
+      github: 'GitHub',
+    },
+    company: {
+      welcome: 'Välkommen till Junext AB',
+      headline: 'Vad är',
+      next: 'Nästa?',
+      bio: 'Hej, jag är Jiraporn! Jag driver Junext AB — ett konsultbolag med specialisering inom Backend & Cloud Infrastructure Engineering (AWS, GCP) med expertis inom Business Intelligence. Jag expanderar även inom Cybersäkerhet, Digital Forensik och AI — områden jag aktivt bygger kompetens inom och gärna tar uppdrag i.',
+    },
+    card: {
+      title: 'Backend & Cloud-infrastrukturingenjör med expertis inom Business Intelligence',
+      subtitle: 'Fördjupar mig inom Cybersäkerhet · Digital Forensik · AI',
+      bio: 'Jag är en pragmatisk och nyfiken person som verkligen älskar att lösa problem. När jag inte kodar hittar du mig utomhus i naturen, på tennisbanan eller i trädgården. 🌿🎾',
+      skills: 'Kompetenser',
+      certifications: 'Certifieringar',
+      courses: 'Kurser',
+      education: 'Utbildning',
+      interests: 'Intressen',
+    },
+    experience: {
+      title: 'Erfarenhet & Kunder 🤝',
+      subtitle: '15+ år i branschen',
+      now: 'Nu',
+      client: 'Kund',
+    },
+    customers: {
+      title: 'Nöjda Kunder 🤝',
+      subtitle: 'Stolt att ha arbetat med fantastiska organisationer',
+      visit: 'Besök ↗',
+      tf_desc: 'Region Stockholm — kollektivtrafikmyndighet',
+      gokind_desc: 'Följ bara pengarna — identifiera automatiskt möjligheter och risker i bankkonton via Gokinds API',
+    },
+    footer: {
+      details: 'Företagsuppgifter',
+      address: 'Adress',
+      phone: 'Telefon',
+      rights: 'Alla rättigheter förbehållna',
+      registered: 'Registrerad ✓',
+    },
+    phone: {
+      hidden: 'Dold — svara på en Java-fråga för att visa',
+      challenge: 'Java-utmaning 🎯',
+      wrong: 'Fel — provar en annan fråga…',
+    },
+  },
+}
