@@ -4,7 +4,7 @@ import CompanySection from './components/CompanySection'
 import ExperienceSection from './components/ExperienceSection'
 import CodeBackground from './components/CodeBackground'
 import PhoneReveal from './components/PhoneReveal'
-import { useLanguage } from './context/LanguageContext'
+import { useLanguage } from './context/useLanguage'
 import { translations } from './i18n/translations'
 
 export default function App() {

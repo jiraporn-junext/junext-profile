@@ -1,6 +1,5 @@
-import { createContext, useContext, useState, useEffect } from 'react'
-
-const LanguageContext = createContext({ lang: 'sv', toggle: () => {} })
+import { useState, useEffect } from 'react'
+import { LanguageContext } from './useLanguage'
 
 export function LanguageProvider({ children }) {
   const [lang, setLang] = useState(() => {
@@ -23,8 +22,4 @@ export function LanguageProvider({ children }) {
       {children}
     </LanguageContext.Provider>
   )
-}
-
-export function useLanguage() {
-  return useContext(LanguageContext)
 }

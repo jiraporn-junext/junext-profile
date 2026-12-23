@@ -1,5 +1,5 @@
 import Avatar from './Avatar'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { translations } from '../i18n/translations'
 
 const skills = [
@@ -23,10 +23,14 @@ const certifications = [
 
 const courses = {
   en: [
+    { school: 'University West (HT2026)', items: ['Cybersecurity in Cloud Services'] },
+    { school: 'KTH Royal Institute of Technology (HT2026)', items: ['Cyber Security Analysis'] },
     { school: 'Halmstad University (2025–2026)', items: ['Cyber Defenders', 'Digital Detectives', 'Business Intelligence', 'Fundamentals of Computer Vision with Deep Learning'] },
     { school: 'Other', items: ['Google Cloud Fundamentals: Core Infrastructure', 'Basic course of Information Security', 'Leadership Management', 'Prince II'] },
   ],
   sv: [
+    { school: 'Högskolan Väst (HT2026)', items: ['Cybersecurity in Cloud Services'] },
+    { school: 'KTH Royal Institute of Technology (HT2026)', items: ['Cyber Security Analysis'] },
     { school: 'Halmstad Högskolan (2025–2026)', items: ['Cyber Defenders', 'Digital Detectives', 'Business Intelligence', 'Fundamentals of Computer Vision with Deep Learning'] },
     { school: 'Övriga', items: ['Google Cloud Fundamentals: Core Infrastructure', 'Grundläggande informationssäkerhet', 'Ledarskapsutbildning', 'Prince II'] },
   ],

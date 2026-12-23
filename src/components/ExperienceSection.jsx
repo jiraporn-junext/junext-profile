@@ -1,4 +1,4 @@
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/useLanguage'
 import { translations } from '../i18n/translations'
 
 const experiences = [
@@ -9,21 +9,25 @@ const experiences = [
     current: true,
     featured: true,
     customerLabel: 'Region Stockholm — SL',
-    tech: ['Java 21', 'Spring Boot 3', 'AWS', 'Terraform', 'Kubernetes', 'K3S', 'React', 'Grafana', 'Prometheus', 'OpenTelemetry', 'Bitbucket CI/CD'],
+    tech: ['Java 25', 'Spring Boot 3', '.NET', 'Azure DevOps', 'REST', 'MQTT', 'AWS', 'Terraform', 'Kubernetes', 'K3S', 'React', 'Grafana', 'Prometheus', 'OpenTelemetry', 'Bitbucket CI/CD'],
     highlights: {
       en: [
+        'New station information system for the SL website using .NET and Azure DevOps',
+        'Built a REST/MQTT API for elevator status at SL stations as part of the accessibility project',
         'Infotainment system for Stockholm public transport vehicles (CMS, backend, vehicle displays)',
         'Built Grafana & AWS OpenSearch dashboards for operations and traffic monitoring',
         'Secured CI/CD with OIDC on Bitbucket Pipelines + AWS EC2 runner',
         'Implemented OpenTelemetry observability for Spring Boot microservices',
-        'AWS Polly text-to-speech POC for audio announcements on vehicles',
+        'Built a proof-of-concept REST/MQTT API for text-to-speech announcements in public transport using AWS Polly',
       ],
       sv: [
+        'Nytt stationsinformationssystem för SL:s webbplats med .NET och Azure DevOps',
+        'Byggde ett REST/MQTT-API för hissstatus på SL:s stationer som del av tillgänglighetsprojektet',
         'Infotainmentsystem för Stockholms kollektivtrafikfordon (CMS, backend, fordonsbildskärmar)',
         'Byggde Grafana & AWS OpenSearch-dashboards för drift- och trafikövervakning',
         'Säkrade CI/CD med OIDC i Bitbucket Pipelines + AWS EC2-runner',
         'Implementerade OpenTelemetry-observabilitet för Spring Boot-mikrotjänster',
-        'AWS Polly text-till-tal POC för ljudutrop på fordon',
+        'Byggde ett proof-of-concept REST/MQTT-API för text-till-tal-utrop i kollektivtrafiken med AWS Polly',
       ],
     },
   },
